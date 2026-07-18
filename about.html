@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Venite University</title>
+  
+  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/graduation-cap.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADING PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-spinner">
+      <i class="fa-solid fa-graduation-cap preloader-icon"></i>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR (STICKY GLASSMORPHISM) -->
+  <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="bg-primary text-warning p-2 rounded-3 d-inline-flex align-items-center justify-content-center">
+          <i class="fa-solid fa-graduation-cap fs-4"></i>
+        </div>
+        <div class="lh-1">
+          <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+          <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="programmes.html">Programmes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <button class="btn btn-premium px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="relative text-center text-white bg-dark overflow-hidden" style="background-image: linear-gradient(rgba(12,35,64,0.95), rgba(12,35,64,0.95)), url('https://picsum.photos/seed/ab-banner/1200/400'); background-size: cover; background-position: center; padding: 120px 0 60px 0;">
+    <div class="container position-relative z-1 pt-4">
+      <span class="text-warning text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Institutional Profile</span>
+      <h1 class="display-4 fw-extrabold text-white">About Venite University</h1>
+      <p class="lead text-light max-w-2xl mx-auto fw-light" style="opacity: 0.8;">Explore our historical roots, guiding principles, core credentials, and platform development stages.</p>
+    </div>
+  </section>
+
+  <!-- HISTORY, VISION & MISSION -->
+  <section class="py-5 bg-white">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="position-relative rounded-4 overflow-hidden shadow-xl" style="height: 480px;">
+            <img src="https://picsum.photos/seed/ab-history/600/800" alt="Venite University Senate Building" class="w-100 h-100 object-fit-cover">
+            <div class="position-absolute bottom-0 start-0 end-0 p-4" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent);">
+              <span class="text-warning text-uppercase fw-bold small">Our Legacy</span>
+              <h4 class="text-white fw-bold">Rooted in heritage, branching into discoveries</h4>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-7" data-aos="fade-left">
+          <h2 class="display-6 fw-extrabold text-primary mb-4">History & Milestones</h2>
+          <p class="text-muted leading-relaxed">
+            Venite University was founded near the turn of the century by a committee of visionaries, pioneering industrial researchers, and distinguished scholars who desired to establish a model higher education center. The goal was simple: to construct a premium university where theoretical research merges seamlessly with active enterprise.
+          </p>
+          <p class="text-muted leading-relaxed mb-5">
+            Over the past two decades, Venite has evolved from a small campus to an expansive hub serving thousands of local and international students. We have consistently set records in scientific innovations, legal advocacy, and clinical healthcare studies, cementing our spot as a premier educational light on the continent.
+          </p>
+          
+          <div class="row g-4 border-top pt-4">
+            <div class="col-md-6">
+              <div class="p-4 bg-light rounded-4 border h-100">
+                <div class="bg-primary text-warning rounded-3 p-2.5 d-inline-flex mb-3"><i class="fa-solid fa-bullseye fs-5"></i></div>
+                <h3 class="fw-bold fs-5 text-dark">Our Mission</h3>
+                <p class="text-muted small mb-0">To cultivate exceptional leaders, generate groundbreaking research, and deploy transformative systems that drive industrial self-reliance and community growth.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-4 bg-light rounded-4 border h-100">
+                <div class="bg-primary text-warning rounded-3 p-2.5 d-inline-flex mb-3"><i class="fa-solid fa-compass fs-5"></i></div>
+                <h3 class="fw-bold fs-5 text-dark">Our Vision</h3>
+                <p class="text-muted small mb-0">To be a leading global research university, celebrated for our creative educational approach, high graduate employability, and scientific leadership.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Core Values -->
+      <div class="mt-5 pt-5">
+        <div class="text-center max-w-3xl mx-auto mb-5">
+          <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Core Values</span>
+          <h3 class="fw-bold display-6 text-primary">The Principles That Guide Us</h3>
+        </div>
+        
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <div class="p-4 bg-light border rounded-4 h-100 text-center">
+              <div class="bg-primary text-warning rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 55px; height: 55px;"><i class="fa-solid fa-shield-halved fs-4"></i></div>
+              <h4 class="fw-bold fs-5 text-dark mb-2">Integrity</h4>
+              <p class="text-muted small mb-0">Upholding absolute honesty, transparency, and ethical conduct in all academic and professional relationships.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="p-4 bg-light border rounded-4 h-100 text-center">
+              <div class="bg-warning bg-opacity-15 text-warning rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 55px; height: 55px;"><i class="fa-solid fa-lightbulb fs-4"></i></div>
+              <h4 class="fw-bold fs-5 text-dark mb-2">Innovation</h4>
+              <p class="text-muted small mb-0">Fostering a creative ecosystem that encourages bold questions, scientific designs, and startup venture models.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="p-4 bg-light border rounded-4 h-100 text-center">
+              <div class="bg-success bg-opacity-10 text-success rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 55px; height: 55px;"><i class="fa-solid fa-award fs-4"></i></div>
+              <h4 class="fw-bold fs-5 text-dark mb-2">Excellence</h4>
+              <p class="text-muted small mb-0">Commitment to the highest standards of active instruction, peer publication, and global research contribution.</p>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="p-4 bg-light border rounded-4 h-100 text-center">
+              <div class="bg-purple bg-opacity-10 text-purple rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 55px; height: 55px; color: purple;"><i class="fa-solid fa-users-line fs-4"></i></div>
+              <h4 class="fw-bold fs-5 text-dark mb-2">Leadership</h4>
+              <p class="text-muted small mb-0">Nurturing ethical influencers, community problem-solvers, and self-confident decision-makers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE VENITE -->
+  <section class="py-5 bg-light border-top border-bottom">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Why Venite</span>
+          <h2 class="display-6 fw-extrabold text-primary mb-4">A Choice for Academic Pioneers</h2>
+          <p class="text-muted leading-relaxed mb-4">
+            We believe that higher tertiary education must adapt to the challenges of the future. Our learning model departs from rote memorization to emphasize hands-on problem solving, technological competence, and ethical entrepreneurship.
+          </p>
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="p-4 bg-white border rounded-4 text-center">
+                <span class="d-block display-6 fw-extrabold text-primary">95%</span>
+                <span class="small text-muted text-uppercase fw-bold mt-1 d-block" style="font-size: 10px;">Graduate Employment</span>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="p-4 bg-white border rounded-4 text-center">
+                <span class="d-block display-6 fw-extrabold text-primary">1:15</span>
+                <span class="small text-muted text-uppercase fw-bold mt-1 d-block" style="font-size: 10px;">Lecturer-Student Ratio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="row g-4">
+            <div class="col-sm-6">
+              <div class="p-4 bg-white border rounded-4 h-100">
+                <h4 class="fw-bold fs-6 text-dark mb-2">Modern Classrooms</h4>
+                <p class="text-muted small mb-0">Smart interactive panels, ergonomic design, air-conditioning, and full digital hybrid connectivity.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 bg-white border rounded-4 h-100">
+                <h4 class="fw-bold fs-6 text-dark mb-2">Active Research</h4>
+                <p class="text-muted small mb-0">Dedicated grants supporting clean energies, bio-medicine, software networks, and data simulations.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 bg-white border rounded-4 h-100">
+                <h4 class="fw-bold fs-6 text-dark mb-2">Qualified staff</h4>
+                <p class="text-muted small mb-0">Over 85% of our lecturers carry doctoral degrees from top research institutes with active consulting.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-4 bg-white border rounded-4 h-100">
+                <h4 class="fw-bold fs-6 text-dark mb-2">Scholarship Plans</h4>
+                <p class="text-muted small mb-0">Merit scholarships covering up to 100% of school fees for high scoring O-level and sports applicants.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITE DEVELOPMENT TIMELINE -->
+  <section class="py-5 bg-white">
+    <div class="container py-5">
+      <div class="text-center max-w-3xl mx-auto mb-5 pb-3">
+        <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Web Development</span>
+        <h2 class="display-6 fw-extrabold text-primary mb-3">Portal Development Process</h2>
+        <p class="text-muted">A professional timeline mapping out the design thinking, UI visual mockups, responsive frontend coding, and browser testing of this digital experience.</p>
+      </div>
+      
+      <div class="timeline-container py-4">
+        <!-- Step 1 -->
+        <div class="timeline-row flex-lg-row-reverse" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-magnifying-glass"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 1</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">Requirement Analysis</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Understand educational institution brand pillars and objectives</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Identify key portal pages: Home, About, Programmes, Contact</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Plan dynamic validations, accordions, and counter structures</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 2 -->
+        <div class="timeline-row" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-compass-drafting"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 2</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">Planning & Architecture</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Wireframe clear visual sections and content hierachies</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Layout intuitive navigation pathways and responsive menus</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Finalize corporate colors (deep academic blue/gold) and Poppins font</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 3 -->
+        <div class="timeline-row flex-lg-row-reverse" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-pen-nib"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 3</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">UI/UX Design</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Implement modern glassmorphism panels and high contrast visual elements</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Formulate fluid layout constraints for mobile, tablet, and desktop</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Ensure strict WCAG AA typography and background contrast</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 4 -->
+        <div class="timeline-row" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-code"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 4</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">Frontend Development</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Code semantic, modern HTML5 structures and SEO tags</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Style UI assets with Bootstrap 5 utility libraries and CSS transitions</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Implement animations (AOS) and form validations with clean ES6 JavaScript</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 5 -->
+        <div class="timeline-row flex-lg-row-reverse" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-clipboard-check"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 5</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">Testing & Optimization</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Conduct cross-browser testing (Chrome, Edge, Safari, Firefox)</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Validate inputs with regex expressions for security</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Audit page loading speed, compress assets, and resolve code errors</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Step 6 -->
+        <div class="timeline-row" data-aos="fade-up">
+          <div class="timeline-col-empty d-none d-lg-block"></div>
+          <div class="timeline-badge"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          <div class="timeline-card-wrapper">
+            <div class="p-4 p-md-5 bg-light rounded-4 border">
+              <span class="badge bg-primary text-warning uppercase px-3 py-1.5 rounded-pill mb-3" style="font-size: 11px;">Step 6</span>
+              <h3 class="fw-bold fs-5 text-dark mb-3">Deployment & Maintenance</h3>
+              <ul class="list-unstyled d-flex flex-column gap-2 text-muted small mb-0">
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Bundle flat static directory structure with absolute path links</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Host portal on GitHub Pages or Vercel using git commands</li>
+                <li class="d-flex align-items-center gap-2"><i class="fa-solid fa-circle text-primary" style="font-size: 6px;"></i> Create descriptive documentation for further code enhancements</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light border-top border-secondary py-5">
+    <div class="container py-3">
+      <div class="row gy-5 gx-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-flex align-items-center gap-2 mb-4" href="index.html">
+            <div class="bg-primary text-warning p-2 rounded-3 d-inline-flex">
+              <i class="fa-solid fa-graduation-cap fs-5"></i>
+            </div>
+            <div class="lh-1">
+              <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+              <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+            </div>
+          </a>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Inspiring Innovation, Leadership, and Excellence. Venite University is a premier institution dedicated to cultivating global leaders and groundbreaking discoveries.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Quick Links</h4>
+          <ul class="list-unstyled d-flex flex-column gap-2 text-light small" style="opacity: 0.8;">
+            <li><a href="index.html" class="text-light text-decoration-none hover:text-warning">Home</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none hover:text-warning">About Us</a></li>
+            <li><a href="programmes.html" class="text-light text-decoration-none hover:text-warning">Programmes</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none hover:text-warning">Contact Us</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none hover:text-warning">Admissions Portal</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Contact Details</h4>
+          <ul class="list-unstyled d-flex flex-column gap-3 text-light small" style="opacity: 0.8;">
+            <li class="d-flex align-items-start gap-2">
+              <i class="fa-solid fa-map-pin text-warning mt-1"></i>
+              <span>100 Venite Avenue, University District, Lagos, Nigeria</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-phone text-warning"></i>
+              <span>+234 (1) 555-0199</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-envelope text-warning"></i>
+              <span>admissions@venite.edu.ng</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Newsletter</h4>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Subscribe to get the latest research updates, academic events, and campus announcements.
+          </p>
+          <form class="position-relative">
+            <input type="email" placeholder="Enter your email" class="form-control bg-secondary bg-opacity-10 border-0 text-light py-2.5 pe-5 small" style="background-color: rgba(255,255,255,0.05) !important;">
+            <button type="submit" class="btn btn-primary text-warning position-absolute end-0 top-0 bottom-0 px-3 border-0 d-inline-flex justify-content-center align-items-center" aria-label="Subscribe"><i class="fa-solid fa-paper-plane text-white"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <hr class="border-secondary my-4">
+      
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-3 text-light" style="font-size: 11px; opacity: 0.65;">
+        <p class="mb-0">&copy; 2026 Venite University. All Rights Reserved.</p>
+        <div class="d-flex gap-4">
+          <a href="contact.html" class="text-light text-decoration-none transition">Privacy Policy</a>
+          <a href="contact.html" class="text-light text-decoration-none transition">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL TO TOP -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- APPLY ADMISSION MODAL -->
+  <div class="modal fade" id="applyModal" tabindex="-1" aria-labelledby="applyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3 d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-3">
+            <i class="fa-solid fa-graduation-cap text-warning fs-3"></i>
+            <div>
+              <h3 class="modal-title fw-bold fs-5 text-white mb-0" id="applyModalLabel">Application Portal</h3>
+              <p class="text-light small mb-0" style="opacity: 0.8; font-size: 11px;">Start your premium academic journey today</p>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        
+        <div class="modal-body p-4 p-md-5" style="max-height: 75vh; overflow-y: auto;">
+          <form id="applyForm" class="row g-4">
+            <div class="col-md-6">
+              <label for="applyName" class="form-label"><i class="fa-solid fa-user text-primary me-1"></i> Full Name</label>
+              <input type="text" class="form-control" id="applyName" placeholder="John Doe">
+            </div>
+            <div class="col-md-6">
+              <label for="applyEmail" class="form-label"><i class="fa-solid fa-envelope text-primary me-1"></i> Email Address</label>
+              <input type="email" class="form-control" id="applyEmail" placeholder="johndoe@example.com">
+            </div>
+            <div class="col-md-6">
+              <label for="applyPhone" class="form-label"><i class="fa-solid fa-phone text-primary me-1"></i> Phone Number</label>
+              <input type="tel" class="form-control" id="applyPhone" placeholder="+234 801 234 5678">
+            </div>
+            <div class="col-md-6">
+              <label for="applyLevel" class="form-label"><i class="fa-solid fa-graduation-cap text-primary me-1"></i> Level of Study</label>
+              <select class="form-select" id="applyLevel">
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Postgraduate (Masters)">Postgraduate (Masters)</option>
+                <option value="Postgraduate (PhD)">Postgraduate (PhD)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="applyProgramme" class="form-label"><i class="fa-solid fa-book text-primary me-1"></i> Programme of Choice</label>
+              <select class="form-select" id="applyProgramme">
+                <option value="Computer Science">Computer Science</option>
+                <option value="Medicine">Medicine & Surgery</option>
+                <option value="Nursing">Nursing Science</option>
+                <option value="Pharmacy">Pharmacy</option>
+                <option value="Law">Law (LL.B)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="applyTerm" class="form-label"><i class="fa-solid fa-calendar text-primary me-1"></i> Start Term</label>
+              <select class="form-select" id="applyTerm">
+                <option value="Fall 2026">Fall Semester (September 2026)</option>
+                <option value="Spring 2027">Spring Semester (January 2027)</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="applyNotes" class="form-label">Academic Background & Notes</label>
+              <textarea class="form-control" id="applyNotes" rows="3" placeholder="Briefly state your high school grades, subjects, honors, or any inquiries you have."></textarea>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-2 mt-4 pt-2 border-top">
+              <button type="button" class="btn btn-light px-4 py-2" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary bg-primary border-primary px-5 py-2">Submit Application</button>
+            </div>
+          </form>
+          
+          <div id="applyFeedback" class="text-center py-4 d-none">
+            <div class="d-inline-flex align-items-center justify-content-center bg-success bg-opacity-10 text-success rounded-circle p-3 mb-4" style="width: 80px; height: 80px;">
+              <i class="fa-solid fa-circle-check display-5"></i>
+            </div>
+            <h4 class="fw-bold text-dark mb-2">Application Received!</h4>
+            <p class="text-muted max-w-sm mx-auto mb-4">
+              Thank you, <span id="feedbackStudentName" class="fw-bold text-dark">Student</span>. Your application file for <span id="feedbackProgrammeName" class="fw-bold text-dark">Course</span> has been compiled successfully.
+            </p>
+            <div class="bg-light border rounded-3 p-4 max-w-sm mx-auto mb-4" style="max-width: 360px;">
+              <span class="text-muted text-uppercase fw-bold tracking-widest d-block mb-1" style="font-size: 10px;">Your Reference ID</span>
+              <span id="feedbackTrackingId" class="fs-4 fw-extrabold text-primary font-monospace" style="letter-spacing: 1.5px;">VU-2026-000000</span>
+            </div>
+            <p class="text-muted small max-w-sm mx-auto mb-5" style="font-size: 11px;">
+              An admission confirmation invoice has been sent to <span id="feedbackEmailName" class="fw-semibold">email</span>. Our registrar will review your transcript and contact you within 3 business days.
+            </p>
+            <button id="resetApplyBtn" class="btn btn-primary bg-primary px-4">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-in-out'
+    });
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

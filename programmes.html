@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programmes & Admissions | Venite University</title>
+  
+  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/graduation-cap.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADING PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-spinner">
+      <i class="fa-solid fa-graduation-cap preloader-icon"></i>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR (STICKY GLASSMORPHISM) -->
+  <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="bg-primary text-warning p-2 rounded-3 d-inline-flex align-items-center justify-content-center">
+          <i class="fa-solid fa-graduation-cap fs-4"></i>
+        </div>
+        <div class="lh-1">
+          <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+          <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="programmes.html">Programmes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <button class="btn btn-premium px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="relative text-center text-white bg-dark overflow-hidden" style="background-image: linear-gradient(rgba(12,35,64,0.95), rgba(12,35,64,0.95)), url('https://picsum.photos/seed/prog-banner/1200/400'); background-size: cover; background-position: center; padding: 120px 0 60px 0;">
+    <div class="container position-relative z-1 pt-4">
+      <span class="text-warning text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Academic Offerings</span>
+      <h1 class="display-4 fw-extrabold text-white">Our Programmes</h1>
+      <p class="lead text-light max-w-2xl mx-auto fw-light" style="opacity: 0.8;">Choose from a wide variety of accredited, industry-aligned undergraduate, postgraduate, and professional study courses.</p>
+    </div>
+  </section>
+
+  <!-- PROGRAMMES ACADEMIC LIST -->
+  <section class="py-5 bg-white">
+    <div class="container py-5">
+      <!-- Tab Controls (Bootstrap Nav Tabs) -->
+      <ul class="nav nav-pills justify-content-center mb-5 pb-3 border-bottom border-light-subtle gap-2" id="programmeTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active px-4 py-2.5 rounded-pill fw-bold" id="undergrad-tab" data-bs-toggle="pill" data-bs-target="#undergrad-content" type="button" role="tab" aria-controls="undergrad-content" aria-selected="true">Undergraduate Programmes</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link px-4 py-2.5 rounded-pill fw-bold" id="postgrad-tab" data-bs-toggle="pill" data-bs-target="#postgrad-content" type="button" role="tab" aria-controls="postgrad-content" aria-selected="false">Postgraduate (Masters, MBA, PhD)</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link px-4 py-2.5 rounded-pill fw-bold" id="certs-tab" data-bs-toggle="pill" data-bs-target="#certs-content" type="button" role="tab" aria-controls="certs-content" aria-selected="false">Professional Certifications</button>
+        </li>
+      </ul>
+      
+      <!-- Tab Content Grid -->
+      <div class="tab-content" id="programmeTabsContent">
+        <!-- Undergraduate Panel -->
+        <div class="tab-pane fade show active" id="undergrad-content" role="tabpanel" aria-labelledby="undergrad-tab">
+          <div class="row g-4">
+            
+            <!-- CS -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-primary bg-opacity-10 text-primary small uppercase tracking-wider" style="font-size: 10px;">Computing & AI</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 4 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-primary bg-opacity-10 text-primary p-2.5 d-inline-flex"><i class="fa-solid fa-laptop-code fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Sc. Computer Science</h3>
+                  </div>
+                  <p class="text-muted small">Master the principles of software engineering, artificial intelligence models, complex database structures, and cloud systems.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Nursing -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-danger bg-opacity-10 text-danger small uppercase tracking-wider" style="font-size: 10px;">Clinical Sciences</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-danger bg-opacity-10 text-danger p-2.5 d-inline-flex"><i class="fa-solid fa-user-nurse fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Sc. Nursing Science</h3>
+                  </div>
+                  <p class="text-muted small">Gain deep clinical competence, maternal healthcare insights, and critical nursing practice skills through simulation labs.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- MBBS -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-danger bg-opacity-10 text-danger small uppercase tracking-wider" style="font-size: 10px;">Clinical Sciences</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 6 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-danger bg-opacity-10 text-danger p-2.5 d-inline-flex"><i class="fa-solid fa-stethoscope fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Medicine & Surgery</h3>
+                  </div>
+                  <p class="text-muted small">A highly rigorous medical program covering advanced human anatomy, pharmacology, pathology, and clinical surgery.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Pharmacy -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-warning bg-opacity-15 text-warning small uppercase tracking-wider" style="font-size: 10px;">Pharmaceuticals</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-warning bg-opacity-15 text-warning p-2.5 d-inline-flex"><i class="fa-solid fa-pills fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Doctor of Pharmacy</h3>
+                  </div>
+                  <p class="text-muted small">Study biochemistry, drug formulation mechanics, clinical pharmacokinetics, toxicology, and global retail pharmacy systems.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Law -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-purple bg-opacity-10 small uppercase tracking-wider" style="color: purple; font-size: 10px;">Law & Advocacy</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-purple bg-opacity-10 p-2.5 d-inline-flex" style="color: purple;"><i class="fa-solid fa-scale-balanced fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">LL.B. Law</h3>
+                  </div>
+                  <p class="text-muted small">Establish a solid foundation in jurisprudence, constitutional frameworks, international commercial arbitration, and active litigation.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Accounting -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-success bg-opacity-10 text-success small uppercase tracking-wider" style="font-size: 10px;">Business School</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 4 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-success bg-opacity-10 text-success p-2.5 d-inline-flex"><i class="fa-solid fa-coins fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Sc. Accounting</h3>
+                  </div>
+                  <p class="text-muted small">Acquire corporate auditing mastery, financial reporting standards, taxation accounting, and modern digital asset tracking.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Economics -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-success bg-opacity-10 text-success small uppercase tracking-wider" style="font-size: 10px;">Business School</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 4 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-success bg-opacity-10 text-success p-2.5 d-inline-flex"><i class="fa-solid fa-earth-africa fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Sc. Economics</h3>
+                  </div>
+                  <p class="text-muted small">Analyze macro-economic modeling, econometrics, public finance policies, global trade, and strategic pricing models.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Engineering -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-warning bg-opacity-15 text-warning small uppercase tracking-wider" style="font-size: 10px;">Engineering</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-warning bg-opacity-15 text-warning p-2.5 d-inline-flex"><i class="fa-solid fa-gears fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Eng. Engineering</h3>
+                  </div>
+                  <p class="text-muted small">Design solid physical structures, mechanical turbine loops, or smart electrical grids using industrial laboratory equipment.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Mass Comm -->
+            <div class="col-md-6 col-lg-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-pink bg-opacity-10 small uppercase tracking-wider" style="color: pink; font-size: 10px;">Arts & Media</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 4 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-pink bg-opacity-10 p-2.5 d-inline-flex" style="color: pink;"><i class="fa-solid fa-newspaper fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">B.Sc. Mass Communication</h3>
+                  </div>
+                  <p class="text-muted small">Excel in digital journalism, corporate media relations, public relations strategies, TV editing, and media ethics.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Course <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        
+        <!-- Postgraduate Panel -->
+        <div class="tab-pane fade" id="postgrad-content" role="tabpanel" aria-labelledby="postgrad-tab">
+          <div class="row g-4">
+            
+            <!-- MBA -->
+            <div class="col-md-6">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-success bg-opacity-10 text-success small uppercase tracking-wider" style="font-size: 10px;">Business School</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 2 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-success bg-opacity-10 text-success p-2.5 d-inline-flex"><i class="fa-solid fa-briefcase fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Masters in Business Administration (MBA)</h3>
+                  </div>
+                  <p class="text-muted small">Designed for active executives and startup founders seeking competence in corporate finance, project scaling, venture capital, and leadership.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- MSc CS -->
+            <div class="col-md-6">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-primary bg-opacity-10 text-primary small uppercase tracking-wider" style="font-size: 10px;">Computing & AI</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 1.5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-primary bg-opacity-10 text-primary p-2.5 d-inline-flex"><i class="fa-solid fa-code fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">M.Sc. Computer Science</h3>
+                  </div>
+                  <p class="text-muted small">Advanced concepts covering machine learning networks, neural structures, cloud architectures, distributed servers, and cybersecurity grids.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- MSc PH -->
+            <div class="col-md-6">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-danger bg-opacity-10 text-danger small uppercase tracking-wider" style="font-size: 10px;">Clinical Sciences</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 1.5 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-danger bg-opacity-10 text-danger p-2.5 d-inline-flex"><i class="fa-solid fa-heart-pulse fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">M.Sc. Public Health</h3>
+                  </div>
+                  <p class="text-muted small">Analyze public epidemiology patterns, environmental safety hazards, clinical policy modeling, and regional disease control.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- PhD -->
+            <div class="col-md-6">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-primary bg-opacity-10 text-primary small uppercase tracking-wider" style="font-size: 10px;">Computing & AI</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 3 Years</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-primary bg-opacity-10 text-primary p-2.5 d-inline-flex"><i class="fa-solid fa-brain fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">PhD Data Science & Machine Learning</h3>
+                  </div>
+                  <p class="text-muted small">A purely research-focused doctoral course aimed at inventing advanced machine learning frameworks, data scaling systems, and peer publications.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+        
+        <!-- Certifications Panel -->
+        <div class="tab-pane fade" id="certs-content" role="tabpanel" aria-labelledby="certs-tab">
+          <div class="row g-4">
+            
+            <!-- Leadership -->
+            <div class="col-md-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-warning bg-opacity-15 text-warning small uppercase tracking-wider" style="font-size: 10px;">Executive</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 6 Months</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-warning bg-opacity-15 text-warning p-2.5 d-inline-flex"><i class="fa-solid fa-user-tie fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Executive Strategy</h3>
+                  </div>
+                  <p class="text-muted small">Acquire high-impact strategic planning power, corporate negotiation tools, and organizational alignment advice.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- Cyber -->
+            <div class="col-md-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-primary bg-opacity-10 text-primary small uppercase tracking-wider" style="font-size: 10px;">Computing</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 6 Months</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-primary bg-opacity-10 text-primary p-2.5 d-inline-flex"><i class="fa-solid fa-shield-halved fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Advanced Cybersecurity</h3>
+                  </div>
+                  <p class="text-muted small">Hands-on practice in penetration testing, vulnerability discovery, ethical hacking structures, and network defense logs.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+            <!-- PMP -->
+            <div class="col-md-4">
+              <div class="p-4 bg-light border rounded-4 h-100 d-flex flex-column justify-content-between">
+                <div>
+                  <div class="d-flex justify-content-between align-items-center mb-3">
+                    <span class="badge bg-success bg-opacity-10 text-success small uppercase tracking-wider" style="font-size: 10px;">Management</span>
+                    <span class="text-muted small"><i class="fa-solid fa-clock me-1"></i> 3 Months</span>
+                  </div>
+                  <div class="d-flex align-items-center gap-3 mb-3">
+                    <div class="rounded-3 bg-success bg-opacity-10 text-success p-2.5 d-inline-flex"><i class="fa-solid fa-list-check fs-5"></i></div>
+                    <h3 class="fw-bold fs-5 text-dark mb-0">Project Management</h3>
+                  </div>
+                  <p class="text-muted small">Master Agile framework, Scrum-master roles, budget modeling, timeline forecasting, and stakeholder communications.</p>
+                </div>
+                <button class="btn btn-light w-100 mt-4 text-primary fw-bold" data-bs-toggle="modal" data-bs-target="#applyModal">Apply For Entry <i class="fa-solid fa-arrow-right ms-1"></i></button>
+              </div>
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMISSIONS ACCORDION (REQUIREMENTS, PROCESS, TUITION, AID) -->
+  <section class="py-5 bg-light border-top border-bottom">
+    <div class="container py-5">
+      <div class="text-center max-w-3xl mx-auto mb-5">
+        <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Guidebook</span>
+        <h2 class="display-6 fw-extrabold text-primary mb-3">Admissions & Tuition Guide</h2>
+        <p class="text-muted">A clear breakdown of our entry requirements, step-by-step application process, standard tuition fee tables, and scholarship plans.</p>
+      </div>
+      
+      <div class="accordion max-w-4xl mx-auto" id="admissionAccordion">
+        <!-- Item 1: Requirements -->
+        <div class="accordion-item" data-aos="fade-up">
+          <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+              <i class="fa-solid fa-file-invoice text-primary me-3 fs-5"></i> Admission Requirements
+            </button>
+          </h2>
+          <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#admissionAccordion">
+            <div class="accordion-body text-muted small p-4">
+              <p class="fw-bold text-dark fs-6 mb-2">Undergraduate Admissions Requirements:</p>
+              <ul class="mb-4 list-disc pl-3 d-flex flex-column gap-1.5">
+                <li>Minimum of 5 credits in O-Level subjects (WAEC/NECO/GCE) including English Language and Mathematics at not more than two sittings.</li>
+                <li>Official high school transcripts and certificates of graduation.</li>
+                <li>An acceptable score in national tertiary entrance tests or Venite's internal entrance interviews.</li>
+              </ul>
+              <p class="fw-bold text-dark fs-6 mb-2">Postgraduate Admissions Requirements:</p>
+              <ul class="mb-0 list-disc pl-3 d-flex flex-column gap-1.5">
+                <li>A Bachelor's degree from an accredited institution with a minimum of Second Class Lower Division (2.2).</li>
+                <li>Two academic/professional letters of reference, an active CV, and a comprehensive Statement of Purpose.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 2: Process -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+          <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+              <i class="fa-solid fa-timeline text-primary me-3 fs-5"></i> Application Process
+            </button>
+          </h2>
+          <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#admissionAccordion">
+            <div class="accordion-body text-muted small p-4">
+              <ol class="list-decimal pl-3 d-flex flex-column gap-3 mb-0">
+                <li><span class="fw-bold text-dark">Submit Application:</span> Launch the online modal and complete the bio-data, selected study course, and entry term.</li>
+                <li><span class="fw-bold text-dark">Provide Records:</span> Upload academic credentials, identity certificates, and high school reference letters.</li>
+                <li><span class="fw-bold text-dark">Aptitude Review:</span> Shortlisted candidates are invited for brief physical or video academic diagnostic interviews.</li>
+                <li><span class="fw-bold text-dark">Offer Letter:</span> Approved applicants receive admission confirmation packages via email with tracking invoices.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 3: Tuition -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+          <h2 class="accordion-header" id="headingThree">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+              <i class="fa-solid fa-dollar-sign text-primary me-3 fs-5"></i> Tuition & Fees Structure
+            </button>
+          </h2>
+          <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#admissionAccordion">
+            <div class="accordion-body text-muted small p-4">
+              <p class="mb-3">Venite University maintains a highly transparent, non-inflationary fee structure. Tuition covers lectures, laboratory gear, and campus high-speed Wi-Fi access.</p>
+              <ul class="mb-3 pl-3 d-flex flex-column gap-2">
+                <li><span class="fw-bold text-dark">Faculty of Clinical Sciences:</span> $2,500 - $3,200 per Academic Year</li>
+                <li><span class="fw-bold text-dark">Faculty of Computing & Engineering:</span> $1,800 - $2,200 per Academic Year</li>
+                <li><span class="fw-bold text-dark">Faculty of Business & Humanities:</span> $1,200 - $1,500 per Academic Year</li>
+              </ul>
+              <div class="p-3 bg-light rounded text-muted" style="font-size: 11px;">
+                *Fees are payable in up to 3 installments per academic term to ease student-parent financial structures.
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Item 4: Scholarships -->
+        <div class="accordion-item" data-aos="fade-up" data-aos-delay="300">
+          <h2 class="accordion-header" id="headingFour">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+              <i class="fa-solid fa-award text-primary me-3 fs-5"></i> Scholarships & Financial Aid
+            </button>
+          </h2>
+          <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#admissionAccordion">
+            <div class="accordion-body text-muted small p-4">
+              <p class="mb-3">We are dedicated to ensuring that financial obstacles do not stop exceptional scholars. Venite funds over $500,000 in scholarships annually.</p>
+              <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                <li><span class="fw-bold text-dark d-block">1. VC Merit Award</span> Covers 100% tuition for students entering with straight A O-Level outcomes.</li>
+                <li><span class="fw-bold text-dark d-block">2. Innovation Grants</span> Geared toward students with working technology prototypes or business registrations.</li>
+                <li><span class="fw-bold text-dark d-block">3. Sports Excellence Award</span> Dedicated to national/regional athletic representatives entering active varsity rosters.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- counselor support -->
+      <div class="p-4 bg-primary text-white rounded-4 shadow-sm max-w-4xl mx-auto mt-5 d-flex flex-column flex-sm-row justify-content-between align-items-center text-center text-sm-start gap-4">
+        <div>
+          <h4 class="fw-bold text-white fs-5 mb-1">Need Personal Counsel?</h4>
+          <p class="small text-light mb-0" style="opacity: 0.8; max-width: 500px;">Our active admissions counselor is online to guide you on courses, scholarships, and installment structures.</p>
+        </div>
+        <button class="btn btn-premium px-4 text-nowrap" data-bs-toggle="modal" data-bs-target="#applyModal">Consult Counsel</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light border-top border-secondary py-5">
+    <div class="container py-3">
+      <div class="row gy-5 gx-4">
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-flex align-items-center gap-2 mb-4" href="index.html">
+            <div class="bg-primary text-warning p-2 rounded-3 d-inline-flex">
+              <i class="fa-solid fa-graduation-cap fs-5"></i>
+            </div>
+            <div class="lh-1">
+              <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+              <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+            </div>
+          </a>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Inspiring Innovation, Leadership, and Excellence. Venite University is a premier institution dedicated to cultivating global leaders and groundbreaking discoveries.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="col-lg-2 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Quick Links</h4>
+          <ul class="list-unstyled d-flex flex-column gap-2 text-light small" style="opacity: 0.8;">
+            <li><a href="index.html" class="text-light text-decoration-none hover:text-warning">Home</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none hover:text-warning">About Us</a></li>
+            <li><a href="programmes.html" class="text-light text-decoration-none hover:text-warning">Programmes</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none hover:text-warning">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Contact Details</h4>
+          <ul class="list-unstyled d-flex flex-column gap-3 text-light small" style="opacity: 0.8;">
+            <li class="d-flex align-items-start gap-2">
+              <i class="fa-solid fa-map-pin text-warning mt-1"></i>
+              <span>100 Venite Avenue, University District, Lagos, Nigeria</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-phone text-warning"></i>
+              <span>+234 (1) 555-0199</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-envelope text-warning"></i>
+              <span>admissions@venite.edu.ng</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Newsletter</h4>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Subscribe to get the latest research updates, academic events, and campus announcements.
+          </p>
+          <form class="position-relative">
+            <input type="email" placeholder="Enter your email" class="form-control bg-secondary bg-opacity-10 border-0 text-light py-2.5 pe-5 small" style="background-color: rgba(255,255,255,0.05) !important;">
+            <button type="submit" class="btn btn-primary text-warning position-absolute end-0 top-0 bottom-0 px-3 border-0 d-inline-flex justify-content-center align-items-center" aria-label="Subscribe"><i class="fa-solid fa-paper-plane text-white"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <hr class="border-secondary my-4">
+      
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-3 text-light" style="font-size: 11px; opacity: 0.65;">
+        <p class="mb-0">&copy; 2026 Venite University. All Rights Reserved.</p>
+        <div class="d-flex gap-4">
+          <a href="contact.html" class="text-light text-decoration-none transition">Privacy Policy</a>
+          <a href="contact.html" class="text-light text-decoration-none transition">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL TO TOP -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- APPLY ADMISSION MODAL -->
+  <div class="modal fade" id="applyModal" tabindex="-1" aria-labelledby="applyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header px-4 py-3 d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-3">
+            <i class="fa-solid fa-graduation-cap text-warning fs-3"></i>
+            <div>
+              <h3 class="modal-title fw-bold fs-5 text-white mb-0" id="applyModalLabel">Application Portal</h3>
+              <p class="text-light small mb-0" style="opacity: 0.8; font-size: 11px;">Start your premium academic journey today</p>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        
+        <div class="modal-body p-4 p-md-5" style="max-height: 75vh; overflow-y: auto;">
+          <form id="applyForm" class="row g-4">
+            <div class="col-md-6">
+              <label for="applyName" class="form-label"><i class="fa-solid fa-user text-primary me-1"></i> Full Name</label>
+              <input type="text" class="form-control" id="applyName" placeholder="John Doe">
+            </div>
+            <div class="col-md-6">
+              <label for="applyEmail" class="form-label"><i class="fa-solid fa-envelope text-primary me-1"></i> Email Address</label>
+              <input type="email" class="form-control" id="applyEmail" placeholder="johndoe@example.com">
+            </div>
+            <div class="col-md-6">
+              <label for="applyPhone" class="form-label"><i class="fa-solid fa-phone text-primary me-1"></i> Phone Number</label>
+              <input type="tel" class="form-control" id="applyPhone" placeholder="+234 801 234 5678">
+            </div>
+            <div class="col-md-6">
+              <label for="applyLevel" class="form-label"><i class="fa-solid fa-graduation-cap text-primary me-1"></i> Level of Study</label>
+              <select class="form-select" id="applyLevel">
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Postgraduate (Masters)">Postgraduate (Masters)</option>
+                <option value="Postgraduate (PhD)">Postgraduate (PhD)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="applyProgramme" class="form-label"><i class="fa-solid fa-book text-primary me-1"></i> Programme of Choice</label>
+              <select class="form-select" id="applyProgramme">
+                <option value="Computer Science">Computer Science</option>
+                <option value="Medicine">Medicine & Surgery</option>
+                <option value="Nursing">Nursing Science</option>
+                <option value="Pharmacy">Pharmacy</option>
+                <option value="Law">Law (LL.B)</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="applyTerm" class="form-label"><i class="fa-solid fa-calendar text-primary me-1"></i> Start Term</label>
+              <select class="form-select" id="applyTerm">
+                <option value="Fall 2026">Fall Semester (September 2026)</option>
+                <option value="Spring 2027">Spring Semester (January 2027)</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label for="applyNotes" class="form-label">Academic Background & Notes</label>
+              <textarea class="form-control" id="applyNotes" rows="3" placeholder="Briefly state your high school grades, subjects, honors, or any inquiries you have."></textarea>
+            </div>
+            <div class="col-12 d-flex justify-content-end gap-2 mt-4 pt-2 border-top">
+              <button type="button" class="btn btn-light px-4 py-2" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary bg-primary border-primary px-5 py-2">Submit Application</button>
+            </div>
+          </form>
+          
+          <div id="applyFeedback" class="text-center py-4 d-none">
+            <div class="d-inline-flex align-items-center justify-content-center bg-success bg-opacity-10 text-success rounded-circle p-3 mb-4" style="width: 80px; height: 80px;">
+              <i class="fa-solid fa-circle-check display-5"></i>
+            </div>
+            <h4 class="fw-bold text-dark mb-2">Application Received!</h4>
+            <p class="text-muted max-w-sm mx-auto mb-4">
+              Thank you, <span id="feedbackStudentName" class="fw-bold text-dark">Student</span>. Your application file for <span id="feedbackProgrammeName" class="fw-bold text-dark">Course</span> has been compiled successfully.
+            </p>
+            <div class="bg-light border rounded-3 p-4 max-w-sm mx-auto mb-4" style="max-width: 360px;">
+              <span class="text-muted text-uppercase fw-bold tracking-widest d-block mb-1" style="font-size: 10px;">Your Reference ID</span>
+              <span id="feedbackTrackingId" class="fs-4 fw-extrabold text-primary font-monospace" style="letter-spacing: 1.5px;">VU-2026-000000</span>
+            </div>
+            <p class="text-muted small max-w-sm mx-auto mb-5" style="font-size: 11px;">
+              An admission confirmation invoice has been sent to <span id="feedbackEmailName" class="fw-semibold">email</span>. Our registrar will review your transcript and contact you within 3 business days.
+            </p>
+            <button id="resetApplyBtn" class="btn btn-primary bg-primary px-4">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-in-out'
+    });
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Venite University",
+  "description": "A premium university website for Venite University, featuring information on programmes, admissions, and campus life, with a modern, fully responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

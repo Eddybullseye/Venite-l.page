@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venite University | Inspiring Innovation, Leadership & Excellence</title>
+  
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/png" href="https://img.icons8.com/color/48/graduation-cap.png">
+  
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- LOADING PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-spinner">
+      <i class="fa-solid fa-graduation-cap preloader-icon"></i>
+    </div>
+    <div class="text-center mt-4">
+      <h2 class="text-white fw-bold tracking-widest text-uppercase mb-1" style="letter-spacing: 4px;">Venite</h2>
+      <p class="text-warning text-uppercase small font-weight-bold" style="letter-spacing: 2px;">University</p>
+    </div>
+  </div>
+
+  <!-- NAVIGATION BAR (STICKY GLASSMORPHISM) -->
+  <nav id="main-navbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <div class="bg-primary text-warning p-2 rounded-3 shadow-sm d-inline-flex justify-content-center align-items-center">
+          <i class="fa-solid fa-graduation-cap fs-4"></i>
+        </div>
+        <div class="lh-1">
+          <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+          <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+        </div>
+      </a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="programmes.html">Programmes</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="d-flex align-items-center">
+          <button class="btn btn-premium px-4" data-bs-toggle="modal" data-bs-target="#applyModal">Apply Now</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <!-- Floating background shapes -->
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    
+    <!-- Hero overlay image -->
+    <div class="hero-overlay-image" style="background-image: url('https://picsum.photos/seed/univ-campus/1920/1080');"></div>
+    
+    <div class="container hero-content py-5">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7 text-center text-lg-start">
+          <div class="badge bg-warning bg-opacity-15 text-warning px-3 py-2 rounded-pill fw-bold mb-4 border border-warning border-opacity-25" data-aos="fade-down">
+            <i class="fa-solid fa-award me-1"></i> Ranked #1 for Innovation & Graduate Employability
+          </div>
+          <h1 class="display-3 fw-extrabold mb-4 text-white leading-tight" data-aos="fade-up" data-aos-delay="100">
+            Welcome to <br>
+            <span class="text-warning">Venite University</span>
+          </h1>
+          <p class="lead mb-5 text-light fw-light" style="opacity: 0.85;" data-aos="fade-up" data-aos-delay="200">
+            Inspiring Innovation, Leadership, and Excellence. We empower the next generation of global visionaries, scholars, and builders through modern instruction.
+          </p>
+          <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3" data-aos="fade-up" data-aos-delay="300">
+            <a href="programmes.html" class="btn btn-premium py-3 px-5 d-inline-flex align-items-center justify-content-center gap-2">
+              Explore Programmes <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="btn btn-premium-outline py-3 px-5" data-bs-toggle="modal" data-bs-target="#applyModal">
+              Apply Now
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-block" data-aos="zoom-in" data-aos-delay="400">
+          <div class="p-2 border border-white border-opacity-10 bg-white bg-opacity-5 rounded-4 shadow-lg overflow-hidden">
+            <div class="rounded-3 overflow-hidden position-relative" style="height: 400px;">
+              <img src="https://picsum.photos/seed/studs-life/600/800" alt="Venite University Campus life" class="w-100 h-100 object-fit-cover">
+              <div class="position-absolute bottom-0 start-0 end-0 p-4 bg-gradient-to-t" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent);">
+                <span class="text-warning text-xs uppercase fw-bold" style="font-size: 11px;">Empowering Futures</span>
+                <h4 class="text-white mt-1 fw-bold">A vibrant, student-centric campus life</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT PREVIEW & STATS -->
+  <section class="py-5 bg-white position-relative">
+    <div class="container py-5">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="row g-3 position-relative">
+            <div class="col-6 space-y-3">
+              <div class="rounded-4 overflow-hidden shadow-sm" style="height: 180px;">
+                <img src="https://picsum.photos/seed/classroom/300/400" alt="Classroom" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="bg-primary text-warning p-4 rounded-4 shadow-lg d-flex flex-column justify-content-between text-white" style="height: 240px; margin-top: 15px;">
+                <i class="fa-solid fa-graduation-cap fs-2"></i>
+                <div>
+                  <h4 class="fw-bold text-white mb-2">Global Standards</h4>
+                  <p class="text-light small mb-0" style="opacity: 0.8;">Curriculums aligned with elite global research institutions.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-6 space-y-3" style="padding-top: 30px;">
+              <div class="rounded-4 overflow-hidden shadow-lg" style="height: 240px;">
+                <img src="https://picsum.photos/seed/labs/300/400" alt="Lab" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="rounded-4 overflow-hidden shadow-sm mt-3" style="height: 180px;">
+                <img src="https://picsum.photos/seed/camp-sports/300/400" alt="Sports" class="w-100 h-100 object-fit-cover">
+              </div>
+            </div>
+            
+            <div class="position-absolute bg-warning text-primary p-4 rounded-4 shadow-xl text-center border border-white border-4" style="bottom: -15px; right: -15px; max-width: 160px;">
+              <span class="d-block display-5 fw-extrabold">20+</span>
+              <span class="small uppercase fw-bold tracking-wider" style="font-size: 10px;">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6" data-aos="fade-left">
+          <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Who We Are</span>
+          <h2 class="display-5 fw-extrabold text-primary mb-4">Nurturing Extraordinary Minds</h2>
+          <p class="text-muted mb-4">
+            Venite University is founded on the pillars of integrity, creative scholarship, and community leadership. Located in an expansive, technologically advanced campus environment, we offer an ideal ecosystem for active study, cutting-edge research, and collaborative breakthroughs.
+          </p>
+          <p class="text-muted mb-5">
+            Our distinct education model focuses on high employability and self-reliance, ensuring that our graduates do not just search for careers, but establish industries.
+          </p>
+          
+          <!-- Animated Stats Grid -->
+          <div id="about-stats" class="row g-4 pt-4 border-top">
+            <div class="col-6 col-sm-6">
+              <div class="stats-card">
+                <div class="stats-number"><span class="counter-value" data-target="15000">0</span>+</div>
+                <div class="small text-muted fw-semibold mt-1">Active Students</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-6">
+              <div class="stats-card">
+                <div class="stats-number"><span class="counter-value" data-target="500">0</span>+</div>
+                <div class="small text-muted fw-semibold mt-1">Expert Lecturers</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-6">
+              <div class="stats-card">
+                <div class="stats-number"><span class="counter-value" data-target="50">0</span>+</div>
+                <div class="small text-muted fw-semibold mt-1">Programmes Offered</div>
+              </div>
+            </div>
+            <div class="col-6 col-sm-6">
+              <div class="stats-card">
+                <div class="stats-number"><span class="counter-value" data-target="95">0</span>%</div>
+                <div class="small text-muted fw-semibold mt-1">Employment Rate</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED FACULTIES -->
+  <section class="py-5 bg-light border-top border-bottom">
+    <div class="container py-5">
+      <div class="text-center max-w-3xl mx-auto mb-5 pb-3">
+        <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Faculties</span>
+        <h2 class="display-6 fw-extrabold text-primary mb-3">Centers of Academic Rigor</h2>
+        <p class="text-muted">Our academic structure is composed of specialized faculties offering market-driven, internationally relevant courses designed to drive growth.</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Faculty of Medicine -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-danger bg-opacity-10 text-danger p-3 mb-4 d-inline-flex">
+                <i class="fa-solid fa-stethoscope fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Medicine & Surgery</h3>
+              <p class="text-muted small leading-relaxed">
+                Train in world-class research labs and standard hospitals, mentored by active clinical specialists and healthcare leaders.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Faculty of Engineering -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-warning bg-opacity-15 text-warning p-3 mb-4 d-inline-flex">
+                <i class="fa-solid fa-gears fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Engineering</h3>
+              <p class="text-muted small leading-relaxed">
+                Design sustainable infrastructure, complex robotic systems, and green power grids using deep mathematical testing.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Faculty of Computing -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-primary bg-opacity-10 text-primary p-3 mb-4 d-inline-flex">
+                <i class="fa-solid fa-laptop-code fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Computing & AI</h3>
+              <p class="text-muted small leading-relaxed">
+                Master machine learning algorithms, cybersecurity defense systems, software architecture, and immersive data science.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Faculty of Business -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-success bg-opacity-10 text-success p-3 mb-4 d-inline-flex">
+                <i class="fa-solid fa-chart-line fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Business Administration</h3>
+              <p class="text-muted small leading-relaxed">
+                Develop executive strategies, corporate finance oversight, market positioning expertise, and scalable modern startup tools.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Faculty of Law -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-purple bg-opacity-10 p-3 mb-4 d-inline-flex" style="background-color: rgba(147, 51, 234, 0.1); color: rgb(147, 51, 234);">
+                <i class="fa-solid fa-scale-balanced fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Law & Advocacy</h3>
+              <p class="text-muted small leading-relaxed">
+                Analyze legal philosophy, policy frameworking, jurisprudence, international corporate laws, and active litigation tactics.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Faculty of Arts -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+          <div class="glass-card p-5 h-100 d-flex flex-column justify-content-between">
+            <div>
+              <div class="rounded-3 bg-pink bg-opacity-10 p-3 mb-4 d-inline-flex" style="background-color: rgba(236, 72, 153, 0.1); color: rgb(236, 72, 153);">
+                <i class="fa-solid fa-palette fs-3"></i>
+              </div>
+              <h3 class="fw-bold fs-4 mb-3">Humanities & Arts</h3>
+              <p class="text-muted small leading-relaxed">
+                Express creative mastery in literature, media, design, and public communication while critically analyzing human systems.
+              </p>
+            </div>
+            <a href="programmes.html" class="mt-4 fw-bold text-primary d-inline-flex align-items-center gap-2 text-decoration-none">
+              Explore Faculty <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAMPUS LIFE GALLERY -->
+  <section class="py-5 bg-white">
+    <div class="container py-5">
+      <div class="text-center max-w-3xl mx-auto mb-5 pb-3">
+        <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Campus Experience</span>
+        <h2 class="display-6 fw-extrabold text-primary mb-3">A Vibrant, Modern Environment</h2>
+        <p class="text-muted">Education at Venite extends beyond classrooms. Discover our athletic fields, tech innovation labs, digital libraries, and smart comfortable hostels.</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- Gallery Item 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="position-relative overflow-hidden rounded-4 shadow-sm" style="height: 280px; group">
+            <img src="https://picsum.photos/seed/athletics/500/400" alt="Sports Center" class="w-100 h-100 object-fit-cover transition" style="transition: var(--transition);">
+            <div class="position-absolute inset-0 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent); top:0; bottom:0; left:0; right:0;">
+              <span class="text-warning small text-uppercase fw-extrabold tracking-wider" style="font-size: 10px;">Athletics & Fitness</span>
+              <h4 class="text-white mt-1 fw-bold fs-5">Olympic-Standard Sports Arena</h4>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Gallery Item 2 -->
+        <div class="col-md-6 col-lg-8" data-aos="fade-up" data-aos-delay="200">
+          <div class="position-relative overflow-hidden rounded-4 shadow-sm" style="height: 280px;">
+            <img src="https://picsum.photos/seed/techhub/800/400" alt="Innovation Hub" class="w-100 h-100 object-fit-cover transition" style="transition: var(--transition);">
+            <div class="position-absolute inset-0 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent); top:0; bottom:0; left:0; right:0;">
+              <span class="text-warning small text-uppercase fw-extrabold tracking-wider" style="font-size: 10px;">Technology & Future</span>
+              <h4 class="text-white mt-1 fw-bold fs-4">Venite Innovation & Robotics Hub</h4>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Gallery Item 3 -->
+        <div class="col-md-6 col-lg-8" data-aos="fade-up" data-aos-delay="300">
+          <div class="position-relative overflow-hidden rounded-4 shadow-sm" style="height: 280px;">
+            <img src="https://picsum.photos/seed/library/800/400" alt="Library" class="w-100 h-100 object-fit-cover transition" style="transition: var(--transition);">
+            <div class="position-absolute inset-0 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent); top:0; bottom:0; left:0; right:0;">
+              <span class="text-warning small text-uppercase fw-extrabold tracking-wider" style="font-size: 10px;">Knowledge Centers</span>
+              <h4 class="text-white mt-1 fw-bold fs-4">24/7 Digital Library & Reading Rooms</h4>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Gallery Item 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="position-relative overflow-hidden rounded-4 shadow-sm" style="height: 280px;">
+            <img src="https://picsum.photos/seed/hostel/500/400" alt="Hostels" class="w-100 h-100 object-fit-cover transition" style="transition: var(--transition);">
+            <div class="position-absolute inset-0 d-flex flex-column justify-content-end p-4" style="background: linear-gradient(to top, rgba(12,35,64,0.9), transparent); top:0; bottom:0; left:0; right:0;">
+              <span class="text-warning small text-uppercase fw-extrabold tracking-wider" style="font-size: 10px;">Student Housing</span>
+              <h4 class="text-white mt-1 fw-bold fs-5">Eco-Friendly Smart Hostels</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS (AUTO-SLIDING CAROUSEL) -->
+  <section class="py-5 bg-primary text-white text-center position-relative overflow-hidden">
+    <!-- background accent -->
+    <div class="position-absolute inset-0 opacity-10 pointer-events-none" style="background-image: url('https://picsum.photos/seed/patt/1000/1000'); background-size: cover;"></div>
+    
+    <div class="container py-5 position-relative z-1">
+      <span class="text-warning text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Testimonials</span>
+      <h2 class="display-6 fw-extrabold text-white mb-5">What Our Scholars Say</h2>
+      
+      <div id="testimonialCarousel" class="carousel slide max-w-4xl mx-auto" data-bs-ride="carousel" data-bs-interval="6000">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <p class="lead italic fw-light px-md-5 mb-4 text-light" style="font-style: italic; font-size: 1.35rem; line-height: 1.8;">
+              &ldquo;My four years at Venite University were truly transformative. The state-of-the-art innovation hubs and the guidance from world-class lecturers equipped me with the skills to land a software engineering role at a global tech firm immediately after graduation.&rdquo;
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <div class="rounded-circle overflow-hidden border border-warning border-2" style="width: 55px; height: 55px;">
+                <img src="https://picsum.photos/seed/sarah-stu/150/150" alt="Sarah Adebayo" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="text-start">
+                <h5 class="fw-bold text-white mb-0">Sarah Adebayo</h5>
+                <p class="text-warning small mb-0 fw-semibold">Class of 2024, B.Sc. Computer Science</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <p class="lead italic fw-light px-md-5 mb-4 text-light" style="font-style: italic; font-size: 1.35rem; line-height: 1.8;">
+              &ldquo;The rigorous clinical training and emphasis on research at Venite University set the foundation for my career in healthcare. The modern simulation labs provided hands-on experience that was invaluable.&rdquo;
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <div class="rounded-circle overflow-hidden border border-warning border-2" style="width: 55px; height: 55px;">
+                <img src="https://picsum.photos/seed/mike-stu/150/150" alt="Dr. Michael Chen" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="text-start">
+                <h5 class="fw-bold text-white mb-0">Dr. Michael Chen</h5>
+                <p class="text-warning small mb-0 fw-semibold">Alumnus, Faculty of Medicine</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <p class="lead italic fw-light px-md-5 mb-4 text-light" style="font-style: italic; font-size: 1.35rem; line-height: 1.8;">
+              &ldquo;Venite University teaches leadership, not just academics. Participating in the international moot court competitions and receiving support from dedicated mentors helped me realize my potential as a legal advocate.&rdquo;
+            </p>
+            <div class="d-flex align-items-center justify-content-center gap-3">
+              <div class="rounded-circle overflow-hidden border border-warning border-2" style="width: 55px; height: 55px;">
+                <img src="https://picsum.photos/seed/amara-stu/150/150" alt="Amara Okafor" class="w-100 h-100 object-fit-cover">
+              </div>
+              <div class="text-start">
+                <h5 class="fw-bold text-white mb-0">Amara Okafor</h5>
+                <p class="text-warning small mb-0 fw-semibold">Final Year, Law Student</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous">
+          <span class="carousel-control-prev-icon p-3 bg-dark bg-opacity-25 rounded-circle" aria-hidden="true" style="color: var(--secondary-color);"><i class="fa-solid fa-chevron-left text-warning"></i></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next">
+          <span class="carousel-control-next-icon p-3 bg-dark bg-opacity-25 rounded-circle" aria-hidden="true" style="color: var(--secondary-color);"><i class="fa-solid fa-chevron-right text-warning"></i></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST NEWS -->
+  <section class="py-5 bg-light border-bottom">
+    <div class="container py-5">
+      <div class="text-center max-w-3xl mx-auto mb-5 pb-3">
+        <span class="text-primary text-uppercase fw-extrabold tracking-widest d-block mb-2 small" style="letter-spacing: 1.5px;">Campus News</span>
+        <h2 class="display-6 fw-extrabold text-primary mb-3">Updates & Announcements</h2>
+        <p class="text-muted">Stay updated with academic calendars, groundbreaking discoveries, international events, and research press releases from Venite.</p>
+      </div>
+      
+      <div class="row g-4">
+        <!-- News Card 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="bg-white rounded-4 shadow-sm border overflow-hidden h-100 d-flex flex-column justify-content-between transition" style="transition: var(--transition);">
+            <div>
+              <div class="position-relative overflow-hidden" style="height: 200px;">
+                <img src="https://picsum.photos/seed/summit/500/300" alt="Global Summit" class="w-100 h-100 object-fit-cover">
+                <div class="position-absolute top-3 start-3 bg-primary text-warning text-xs fw-bold px-3 py-1.5 rounded-pill text-uppercase" style="font-size: 10px;">Event</div>
+              </div>
+              <div class="p-4 space-y-3">
+                <div class="text-muted small fw-semibold d-flex gap-3 mb-2">
+                  <span><i class="fa-solid fa-calendar me-1"></i> July 15, 2026</span>
+                  <span><i class="fa-solid fa-clock me-1"></i> 10:00 AM</span>
+                </div>
+                <h3 class="fw-bold fs-5 mb-2 text-dark">Annual Global Innovation & Entrepreneurship Summit 2026</h3>
+                <p class="text-muted small">
+                  Venite is hosting over 30 tech start-up founders and corporate researchers to speak on industrial AI deployment, green tech, and scale strategy.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 pt-0">
+              <a href="programmes.html" class="fw-bold text-primary small d-inline-flex align-items-center gap-1 text-decoration-none">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- News Card 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="bg-white rounded-4 shadow-sm border overflow-hidden h-100 d-flex flex-column justify-content-between transition" style="transition: var(--transition);">
+            <div>
+              <div class="position-relative overflow-hidden" style="height: 200px;">
+                <img src="https://picsum.photos/seed/scholarship/500/300" alt="Scholarship" class="w-100 h-100 object-fit-cover">
+                <div class="position-absolute top-3 start-3 bg-success text-white text-xs fw-bold px-3 py-1.5 rounded-pill text-uppercase" style="font-size: 10px;">Admissions</div>
+              </div>
+              <div class="p-4 space-y-3">
+                <div class="text-muted small fw-semibold d-flex gap-3 mb-2">
+                  <span><i class="fa-solid fa-calendar me-1"></i> June 28, 2026</span>
+                  <span><i class="fa-solid fa-clock me-1"></i> All Day</span>
+                </div>
+                <h3 class="fw-bold fs-5 mb-2 text-dark">Vice-Chancellor Merit Scholarship Applications Extended</h3>
+                <p class="text-muted small">
+                  The senate has approved the extension of our prestigious fully-funded merit scholarships for undergraduate entries. Applications close end of August.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 pt-0">
+              <a href="programmes.html" class="fw-bold text-primary small d-inline-flex align-items-center gap-1 text-decoration-none">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- News Card 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="bg-white rounded-4 shadow-sm border overflow-hidden h-100 d-flex flex-column justify-content-between transition" style="transition: var(--transition);">
+            <div>
+              <div class="position-relative overflow-hidden" style="height: 200px;">
+                <img src="https://picsum.photos/seed/researcher/500/300" alt="Research grant" class="w-100 h-100 object-fit-cover">
+                <div class="position-absolute top-3 start-3 bg-purple text-white text-xs fw-bold px-3 py-1.5 rounded-pill text-uppercase" style="background-color: rgb(147, 51, 234); font-size: 10px;">Research</div>
+              </div>
+              <div class="p-4 space-y-3">
+                <div class="text-muted small fw-semibold d-flex gap-3 mb-2">
+                  <span><i class="fa-solid fa-calendar me-1"></i> June 10, 2026</span>
+                  <span><i class="fa-solid fa-clock me-1"></i> 02:00 PM</span>
+                </div>
+                <h3 class="fw-bold fs-5 mb-2 text-dark">Venite Lab Clinches $2.5M Renewable Energy Research Grant</h3>
+                <p class="text-muted small">
+                  Our Faculty of Engineering clean energy team has won a major research grant from the United Nations to prototype solar-thermal power storage cells.
+                </p>
+              </div>
+            </div>
+            <div class="p-4 pt-0">
+              <a href="programmes.html" class="fw-bold text-primary small d-inline-flex align-items-center gap-1 text-decoration-none">
+                Read article <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="py-5 bg-primary text-white text-center position-relative overflow-hidden border-top">
+    <!-- background accent lights -->
+    <div class="position-absolute bg-warning rounded-circle blur-3xl opacity-10" style="width: 300px; height: 300px; top: -50px; left: -50px; filter: blur(80px);"></div>
+    <div class="position-absolute bg-info rounded-circle blur-3xl opacity-10" style="width: 300px; height: 300px; bottom: -50px; right: -50px; filter: blur(80px);"></div>
+    
+    <div class="container py-5 position-relative z-1 max-w-4xl mx-auto">
+      <i class="fa-solid fa-graduation-cap text-warning display-4 mb-4"></i>
+      <h2 class="display-5 fw-extrabold text-white mb-4">Join Venite University Today</h2>
+      <p class="lead mb-5 text-light fw-light" style="opacity: 0.9;">
+        Take the bold step towards self-reliance, innovative leadership, and absolute professional success. Our admissions portal is currently open for applications.
+      </p>
+      <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
+        <button class="btn btn-premium py-3 px-5" data-bs-toggle="modal" data-bs-target="#applyModal">
+          Apply Now
+        </button>
+        <a href="contact.html" class="btn btn-premium-outline py-3 px-5 text-decoration-none">
+          Contact Admissions
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-light border-top border-secondary py-5">
+    <div class="container py-3">
+      <div class="row gy-5 gx-4">
+        <!-- Col 1: Logo & details -->
+        <div class="col-lg-4 col-md-6">
+          <a class="navbar-brand d-flex align-items-center gap-2 mb-4" href="index.html">
+            <div class="bg-primary text-warning p-2 rounded-3 shadow-sm d-inline-flex">
+              <i class="fa-solid fa-graduation-cap fs-5"></i>
+            </div>
+            <div class="lh-1">
+              <span class="fs-4 fw-extrabold text-uppercase text-white d-block tracking-wider">Venite</span>
+              <span class="fs-11 fw-semibold text-uppercase tracking-widest text-warning d-block" style="font-size: 10px; letter-spacing: 1.5px;">University</span>
+            </div>
+          </a>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Inspiring Innovation, Leadership, and Excellence. Venite University is a premier institution dedicated to cultivating global leaders and groundbreaking discoveries.
+          </p>
+          <div class="d-flex gap-2">
+            <a href="https://facebook.com" target="_blank" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://linkedin.com" target="_blank" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://twitter.com" target="_blank" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://youtube.com" target="_blank" class="btn btn-dark rounded-3 border-0 bg-secondary bg-opacity-10 text-light p-2 d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <!-- Col 2: Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Quick Links</h4>
+          <ul class="list-unstyled space-y-3 d-flex flex-column gap-2 text-light small" style="opacity: 0.8;">
+            <li><a href="index.html" class="text-light text-decoration-none hover:text-warning transition">Home</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none hover:text-warning transition">About Us</a></li>
+            <li><a href="programmes.html" class="text-light text-decoration-none hover:text-warning transition">Programmes</a></li>
+            <li><a href="contact.html" class="text-light text-decoration-none hover:text-warning transition">Contact Us</a></li>
+            <li><a href="about.html" class="text-light text-decoration-none hover:text-warning transition">Admissions Portal</a></li>
+          </ul>
+        </div>
+        
+        <!-- Col 3: Contacts -->
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Contact Details</h4>
+          <ul class="list-unstyled d-flex flex-column gap-3 text-light small" style="opacity: 0.8;">
+            <li class="d-flex align-items-start gap-2">
+              <i class="fa-solid fa-map-pin text-warning mt-1"></i>
+              <span>100 Venite Avenue, University District, Lagos, Nigeria</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-phone text-warning"></i>
+              <span>+234 (1) 555-0199</span>
+            </li>
+            <li class="d-flex align-items-center gap-2">
+              <i class="fa-solid fa-envelope text-warning"></i>
+              <span>admissions@venite.edu.ng</span>
+            </li>
+            <li class="d-flex align-items-start gap-2">
+              <i class="fa-solid fa-clock text-warning mt-1"></i>
+              <div>
+                <span class="d-block text-white fw-bold">Office Hours:</span>
+                <span class="d-block" style="font-size: 11px;">Mon - Fri: 8:00 AM - 5:00 PM</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Col 4: Newsletter -->
+        <div class="col-lg-3 col-md-6">
+          <h4 class="text-white font-bold text-uppercase tracking-wider small footer-line">Newsletter</h4>
+          <p class="text-light small leading-relaxed mb-4" style="opacity: 0.7;">
+            Subscribe to get the latest research updates, academic events, and campus announcements.
+          </p>
+          <form class="position-relative">
+            <input type="email" placeholder="Enter your email" class="form-control bg-secondary bg-opacity-10 border-0 text-light py-2.5 pe-5 small placeholder-secondary" style="background-color: rgba(255, 255, 255, 0.05) !important;">
+            <button type="submit" class="btn btn-primary text-warning position-absolute end-0 top-0 bottom-0 px-3 border-0 d-inline-flex justify-content-center align-items-center" aria-label="Subscribe"><i class="fa-solid fa-paper-plane text-white"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <hr class="border-secondary my-4">
+      
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-3 text-light" style="font-size: 11px; opacity: 0.65;">
+        <p class="mb-0">&copy; 2026 Venite University. All Rights Reserved. Designed with premium academic excellence.</p>
+        <div class="d-flex gap-4">
+          <a href="contact.html" class="text-light text-decoration-none transition">Privacy Policy</a>
+          <a href="contact.html" class="text-light text-decoration-none transition">Terms of Use</a>
+          <a href="contact.html" class="text-light text-decoration-none transition">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SCROLL TO TOP -->
+  <button id="scrollTopBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- APPLY ADMISSION MODAL (BOOTSTRAP 5) -->
+  <div class="modal fade" id="applyModal" tabindex="-1" aria-labelledby="applyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <!-- Header -->
+        <div class="modal-header px-4 py-3 d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-3">
+            <i class="fa-solid fa-graduation-cap text-warning fs-3"></i>
+            <div>
+              <h3 class="modal-title fw-bold fs-5 text-white mb-0" id="applyModalLabel">Application Portal</h3>
+              <p class="text-light small mb-0" style="opacity: 0.8; font-size: 11px;">Start your premium academic journey today</p>
+            </div>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        
+        <!-- Scrollable Body -->
+        <div class="modal-body p-4 p-md-5" style="max-height: 75vh; overflow-y: auto;">
+          <!-- Validation Form -->
+          <form id="applyForm" class="row g-4">
+            <div class="col-md-6">
+              <label for="applyName" class="form-label"><i class="fa-solid fa-user text-primary me-1"></i> Full Name</label>
+              <input type="text" class="form-control" id="applyName" placeholder="John Doe">
+            </div>
+            <div class="col-md-6">
+              <label for="applyEmail" class="form-label"><i class="fa-solid fa-envelope text-primary me-1"></i> Email Address</label>
+              <input type="email" class="form-control" id="applyEmail" placeholder="johndoe@example.com">
+            </div>
+            
+            <div class="col-md-6">
+              <label for="applyPhone" class="form-label"><i class="fa-solid fa-phone text-primary me-1"></i> Phone Number</label>
+              <input type="tel" class="form-control" id="applyPhone" placeholder="+234 801 234 5678">
+            </div>
+            <div class="col-md-6">
+              <label for="applyLevel" class="form-label"><i class="fa-solid fa-graduation-cap text-primary me-1"></i> Level of Study</label>
+              <select class="form-select" id="applyLevel">
+                <option value="Undergraduate">Undergraduate</option>
+                <option value="Postgraduate (Masters)">Postgraduate (Masters)</option>
+                <option value="Postgraduate (PhD)">Postgraduate (PhD)</option>
+                <option value="Professional Certification">Professional Certification</option>
+              </select>
+            </div>
+            
+            <div class="col-md-6">
+              <label for="applyProgramme" class="form-label"><i class="fa-solid fa-book text-primary me-1"></i> Programme of Choice</label>
+              <select class="form-select" id="applyProgramme">
+                <option value="Computer Science">Computer Science</option>
+                <option value="Medicine">Medicine & Surgery</option>
+                <option value="Nursing">Nursing Science</option>
+                <option value="Pharmacy">Pharmacy</option>
+                <option value="Law">Law (LL.B)</option>
+                <option value="Accounting">Accounting</option>
+                <option value="Economics">Economics</option>
+                <option value="Engineering">Engineering (Civil/Mech/Elec)</option>
+                <option value="Mass Communication">Mass Communication</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label for="applyTerm" class="form-label"><i class="fa-solid fa-calendar text-primary me-1"></i> Start Term</label>
+              <select class="form-select" id="applyTerm">
+                <option value="Fall 2026">Fall Semester (September 2026)</option>
+                <option value="Spring 2027">Spring Semester (January 2027)</option>
+              </select>
+            </div>
+            
+            <div class="col-12">
+              <label for="applyNotes" class="form-label">Academic Background & Notes</label>
+              <textarea class="form-control" id="applyNotes" rows="3" placeholder="Briefly state your high school grades, subjects, honors, or any inquiries you have."></textarea>
+            </div>
+            
+            <div class="col-12 mt-3">
+              <div class="p-3 bg-light rounded border border-light-subtle small text-muted">
+                By submitting this form, you authorize Venite University to process your personal data in accordance with our Privacy Policy.
+              </div>
+            </div>
+            
+            <div class="col-12 d-flex justify-content-end gap-2 mt-4 pt-2 border-top">
+              <button type="button" class="btn btn-light px-4 py-2" data-bs-dismiss="modal">Cancel</button>
+              <button type="submit" class="btn btn-primary bg-primary border-primary px-5 py-2 d-inline-flex align-items-center"><i class="fa-solid fa-paper-plane me-2 text-white"></i> Submit Application</button>
+            </div>
+          </form>
+          
+          <!-- Submission Success Feedback Card (Hidden by default) -->
+          <div id="applyFeedback" class="text-center py-4 d-none">
+            <div class="d-inline-flex align-items-center justify-content-center bg-success bg-opacity-10 text-success rounded-circle p-3 mb-4" style="width: 80px; height: 80px;">
+              <i class="fa-solid fa-circle-check display-5"></i>
+            </div>
+            <h4 class="fw-bold text-dark mb-2">Application Received!</h4>
+            <p class="text-muted max-w-sm mx-auto mb-4">
+              Thank you, <span id="feedbackStudentName" class="fw-bold text-dark">Student</span>. Your application file for <span id="feedbackProgrammeName" class="fw-bold text-dark">Course</span> has been compiled successfully.
+            </p>
+            
+            <div class="bg-light border rounded-3 p-4 max-w-sm mx-auto mb-4" style="max-width: 360px;">
+              <span class="text-muted text-uppercase fw-bold tracking-widest d-block mb-1" style="font-size: 10px;">Your Reference ID</span>
+              <span id="feedbackTrackingId" class="fs-4 fw-extrabold text-primary font-monospace" style="letter-spacing: 1.5px;">VU-2026-000000</span>
+              <p class="text-muted small mt-2 mb-0" style="font-size: 11px;">Copy this tracking ID to trace your admission file status.</p>
+            </div>
+            
+            <p class="text-muted small max-w-sm mx-auto mb-5" style="font-size: 11px;">
+              An admission confirmation invoice has been sent to <span id="feedbackEmailName" class="fw-semibold">email</span>. Our registrar will review your transcript and contact you within 3 business days.
+            </p>
+            
+            <button id="resetApplyBtn" class="btn btn-primary bg-primary px-4">Done</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript CDN dependencies -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+      easing: 'ease-in-out'
+    });
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
